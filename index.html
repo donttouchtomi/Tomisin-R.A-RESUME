@@ -15,11 +15,47 @@
 
     <link rel="stylesheet" href="./css/styles.css">
     <script src="./js/script.js" defer></script>
-    <title>Tomisin Akinyemi - Curriculum Vitae</title>
+    <title>Tomisin R.A - RESUME</title>
 </head>
 
-<body>
+<body id="top">
     <div class="page">
+        <nav class="site-nav" aria-label="Main navigation">
+            <a class="site-nav__logo" href="#top" aria-label="Home">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="8"></circle>
+                    <path d="M4.5 12h15M12 4.5c2.2 2.1 3.3 4.6 3.3 7.5S14.2 17.4 12 19.5M12 4.5c-2.2 2.1-3.3 4.6-3.3 7.5S9.8 17.4 12 19.5"></path>
+                </svg>
+            </a>
+
+            <div class="site-nav__links">
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#certifications">Certifications</a>
+            </div>
+
+            <a class="site-nav__email" href="mailto:tomisinakin6@gmail.com">
+                tomisinakin6@gmail.com
+            </a>
+
+            <button class="site-nav__menu-button" type="button" aria-label="Open menu"
+                aria-expanded="false" aria-controls="mobile-menu">
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="site-nav__mobile-panel" id="mobile-menu" hidden>
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#certifications">Certifications</a>
+                <a class="site-nav__mobile-email" href="mailto:tomisinakin6@gmail.com">
+                    tomisinakin6@gmail.com
+                </a>
+            </div>
+        </nav>
+
         <header class="site-header">
             <img class="profile-image" src="./img/Profile Picture.jpeg" alt="Portrait of Tomisin Akinyemi">
 
@@ -166,69 +202,254 @@
                     <button class="project-filter" type="button" data-category="website"
                         aria-pressed="false">Websites</button>
                     <button class="project-filter" type="button" data-category="graphic-design"
-                        aria-pressed="false">Graphic Design</button>
+                        aria-pressed="false">Designs</button>
                 </div>
 
-                <div class="project-grid">
-                    <!-- Duplicate one project-card article to add another project. -->
+                <div class="project-grid" id="project-grid">
                     <article class="project-card" data-category="website">
-                        <!-- Replace "#" with the live website URL. -->
-                        <a class="project-card__image-link" href="#" target="_blank" rel="noopener noreferrer"
-                            aria-label="Visit Chuk's Kitchen website">
-                            <img class="project-card__image" src="./img/project-preview-placeholder.svg"
-                                alt="Project preview placeholder for Chuk's Kitchen">
-                        </a>
+                        <div class="project-card__preview-wrap">
+                            <iframe class="project-card__preview" src="https://zingy-tanuki-2ae1f0.netlify.app/"
+                                title="Live preview of Chuk's Kitchen" loading="lazy"></iframe>
+                            <a class="project-card__preview-link"
+                                href="https://zingy-tanuki-2ae1f0.netlify.app/" target="_blank"
+                                rel="noopener noreferrer" aria-label="Visit Chuk's Kitchen website"></a>
+                        </div>
                         <div class="project-card__content">
                             <p class="project-card__category">Website</p>
                             <h3 class="project-card__title">Chuk's Kitchen Website</h3>
                             <p class="project-card__description">A website built during my frontend development
                                 internship using JavaScript.</p>
                             <div class="project-card__links">
-                                <a class="project-card__link" href="#" target="_blank" rel="noopener noreferrer">
+                                <a class="project-card__link" href="https://zingy-tanuki-2ae1f0.netlify.app/" target="_blank" rel="noopener noreferrer">
                                     Visit Website
-                                </a>
-                                <!-- Remove this link if no GitHub repository is available. -->
-                                <a class="project-card__link" href="#" target="_blank" rel="noopener noreferrer">
-                                    GitHub Repository
                                 </a>
                             </div>
                         </div>
                     </article>
 
                     <article class="project-card" data-category="website">
-                        <!-- Replace "#" with the live website URL. -->
-                        <a class="project-card__image-link" href="#" target="_blank" rel="noopener noreferrer"
-                            aria-label="Visit the second team frontend project">
-                            <img class="project-card__image" src="./img/project-preview-placeholder.svg"
-                                alt="Project preview placeholder for the second team frontend project">
-                        </a>
+                        <div class="project-card__preview-wrap">
+                            <iframe class="project-card__preview" src="https://elaborate-horse-bb9cd2.netlify.app/"
+                                title="Live preview of the Whitespace landing page" loading="lazy"></iframe>
+                            <a class="project-card__preview-link"
+                                href="https://elaborate-horse-bb9cd2.netlify.app/" target="_blank"
+                                rel="noopener noreferrer" aria-label="Visit the Whitespace landing page"></a>
+                        </div>
                         <div class="project-card__content">
                             <p class="project-card__category">Website</p>
-                            <h3 class="project-card__title">Second Team Frontend Project</h3>
-                            <p class="project-card__description">A second full project completed with a team,
-                                applying frontend development skills in a collaborative setting.</p>
+                            <h3 class="project-card__title">Whitespace Landing Page</h3>
+                            <p class="project-card__description">A landing page showcasing a clean, modern web layout.</p>
                             <div class="project-card__links">
-                                <a class="project-card__link" href="#" target="_blank" rel="noopener noreferrer">
+                                <a class="project-card__link" href="https://elaborate-horse-bb9cd2.netlify.app/"
+                                    target="_blank" rel="noopener noreferrer">
                                     Visit Website
                                 </a>
-                                <!-- Remove this link if no GitHub repository is available. -->
-                                <a class="project-card__link" href="#" target="_blank" rel="noopener noreferrer">
-                                    GitHub Repository
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="website">
+                        <div class="project-card__preview-wrap">
+                            <iframe class="project-card__preview" src="https://deluxe-lokum-9b1b9d.netlify.app/"
+                                title="Live preview of the THREADS fashion site" loading="lazy"></iframe>
+                            <a class="project-card__preview-link"
+                                href="https://deluxe-lokum-9b1b9d.netlify.app/" target="_blank"
+                                rel="noopener noreferrer" aria-label="Visit the THREADS fashion site"></a>
+                        </div>
+                        <div class="project-card__content">
+                            <p class="project-card__category">Website</p>
+                            <h3 class="project-card__title">THREADS Fashion Site</h3>
+                            <p class="project-card__description">A fashion website created to showcase a modern
+                                clothing brand and its collection.</p>
+                            <div class="project-card__links">
+                                <a class="project-card__link" href="https://deluxe-lokum-9b1b9d.netlify.app/"
+                                    target="_blank" rel="noopener noreferrer">
+                                    Visit Website
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="website">
+                        <div class="project-card__preview-wrap">
+                            <iframe class="project-card__preview" src="https://bespoke-dango-46e964.netlify.app/"
+                                title="Live preview of the SOLE footwear site" loading="lazy"></iframe>
+                            <a class="project-card__preview-link"
+                                href="https://bespoke-dango-46e964.netlify.app/" target="_blank"
+                                rel="noopener noreferrer" aria-label="Visit the SOLE footwear site"></a>
+                        </div>
+                        <div class="project-card__content">
+                            <p class="project-card__category">Website</p>
+                            <h3 class="project-card__title">SOLE Footwear Site</h3>
+                            <p class="project-card__description">A footwear website presenting a contemporary shoe
+                                brand and product range.</p>
+                            <div class="project-card__links">
+                                <a class="project-card__link" href="https://bespoke-dango-46e964.netlify.app/"
+                                    target="_blank" rel="noopener noreferrer">
+                                    Visit Website
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="website">
+                        <div class="project-card__preview-wrap">
+                            <iframe class="project-card__preview" src="https://storied-quokka-f5d46b.netlify.app/"
+                                title="Live preview of GNN Kitchen" loading="lazy"></iframe>
+                            <a class="project-card__preview-link"
+                                href="https://storied-quokka-f5d46b.netlify.app/" target="_blank"
+                                rel="noopener noreferrer" aria-label="Visit GNN Kitchen"></a>
+                        </div>
+                        <div class="project-card__content">
+                            <p class="project-card__category">Website</p>
+                            <h3 class="project-card__title">GNN Kitchen</h3>
+                            <p class="project-card__description">A kitchen and food website created to showcase meals,
+                                dishes, and restaurant-style content.</p>
+                            <div class="project-card__links">
+                                <a class="project-card__link" href="https://storied-quokka-f5d46b.netlify.app/"
+                                    target="_blank" rel="noopener noreferrer">
+                                    Visit Website
                                 </a>
                             </div>
                         </div>
                     </article>
 
                     <article class="project-card" data-category="graphic-design">
-                        <img class="project-card__image" src="./img/project-preview-placeholder.svg"
-                            alt="Project preview placeholder for Graphic Design Foundations">
+                        <a class="project-card__image-link" href="./img/Designs/ABC Consult I.jpg"
+                            target="_blank" rel="noopener noreferrer">
+                            <img class="project-card__image" src="./img/Designs/ABC Consult I.jpg"
+                                alt="ABC Consult I business consultation graphic design">
+                        </a>
                         <div class="project-card__content">
                             <p class="project-card__category">Graphic Design</p>
-                            <h3 class="project-card__title">Graphic Design Foundations</h3>
-                            <p class="project-card__description">Foundational graphic design study completed through
-                                Coursera, with a certificate available in my Certifications section.</p>
+                            <h3 class="project-card__title">ABC Consult I</h3>
+                            <p class="project-card__description">A business consultation graphic design.</p>
                         </div>
                     </article>
+
+                    <article class="project-card" data-category="graphic-design">
+                        <a class="project-card__image-link" href="./img/Designs/Brutalism.jpg"
+                            target="_blank" rel="noopener noreferrer">
+                            <img class="project-card__image" src="./img/Designs/Brutalism.jpg"
+                                alt="Brutalist poster graphic design with bold geometric typography">
+                        </a>
+                        <div class="project-card__content">
+                            <p class="project-card__category">Graphic Design</p>
+                            <h3 class="project-card__title">Brutalism</h3>
+                            <p class="project-card__description">A bold poster inspired by brutalist visual design.</p>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="graphic-design">
+                        <a class="project-card__image-link" href="./img/Designs/Cench.jpg"
+                            target="_blank" rel="noopener noreferrer">
+                            <img class="project-card__image" src="./img/Designs/Cench.jpg"
+                                alt="Cench music artist portrait graphic design">
+                        </a>
+                        <div class="project-card__content">
+                            <p class="project-card__category">Graphic Design</p>
+                            <h3 class="project-card__title">Cench</h3>
+                            <p class="project-card__description">A music artist portrait graphic design.</p>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="graphic-design" hidden>
+                        <a class="project-card__image-link" href="./img/Designs/ESPN Paul George.jpg"
+                            target="_blank" rel="noopener noreferrer">
+                            <img class="project-card__image" src="./img/Designs/ESPN Paul George.jpg"
+                                alt="ESPN-style Paul George basketball player graphic design">
+                        </a>
+                        <div class="project-card__content">
+                            <p class="project-card__category">Graphic Design</p>
+                            <h3 class="project-card__title">ESPN Paul George</h3>
+                            <p class="project-card__description">A basketball player graphic inspired by ESPN visuals.</p>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="graphic-design" hidden>
+                        <a class="project-card__image-link" href="./img/Designs/Garnish Foods Logo I.jpg"
+                            target="_blank" rel="noopener noreferrer">
+                            <img class="project-card__image" src="./img/Designs/Garnish Foods Logo I.jpg"
+                                alt="Garnish Foods restaurant logo graphic design">
+                        </a>
+                        <div class="project-card__content">
+                            <p class="project-card__category">Graphic Design</p>
+                            <h3 class="project-card__title">Garnish Foods Logo I</h3>
+                            <p class="project-card__description">A restaurant logo concept for Garnish Foods.</p>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="graphic-design" hidden>
+                        <a class="project-card__image-link" href="./img/Designs/Jorja Smith.jpg"
+                            target="_blank" rel="noopener noreferrer">
+                            <img class="project-card__image" src="./img/Designs/Jorja Smith.jpg"
+                                alt="Jorja Smith music artist portrait graphic design">
+                        </a>
+                        <div class="project-card__content">
+                            <p class="project-card__category">Graphic Design</p>
+                            <h3 class="project-card__title">Jorja Smith</h3>
+                            <p class="project-card__description">A music artist portrait graphic design.</p>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="graphic-design" hidden>
+                        <a class="project-card__image-link" href="./img/Designs/Lil Nas X.jpg"
+                            target="_blank" rel="noopener noreferrer">
+                            <img class="project-card__image" src="./img/Designs/Lil Nas X.jpg"
+                                alt="Lil Nas X music artist portrait graphic design">
+                        </a>
+                        <div class="project-card__content">
+                            <p class="project-card__category">Graphic Design</p>
+                            <h3 class="project-card__title">Lil Nas X</h3>
+                            <p class="project-card__description">A music artist portrait graphic design.</p>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="graphic-design" hidden>
+                        <a class="project-card__image-link" href="./img/Designs/Mr AK Tailor Flyer.jpg"
+                            target="_blank" rel="noopener noreferrer">
+                            <img class="project-card__image" src="./img/Designs/Mr AK Tailor Flyer.jpg"
+                                alt="Mr AK Tailor promotional flyer graphic design">
+                        </a>
+                        <div class="project-card__content">
+                            <p class="project-card__category">Graphic Design</p>
+                            <h3 class="project-card__title">Mr AK Tailor Flyer</h3>
+                            <p class="project-card__description">A promotional flyer for Mr AK Tailor.</p>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="graphic-design" hidden>
+                        <a class="project-card__image-link" href="./img/Designs/Rihanna.jpg"
+                            target="_blank" rel="noopener noreferrer">
+                            <img class="project-card__image" src="./img/Designs/Rihanna.jpg"
+                                alt="Rihanna music artist portrait graphic design">
+                        </a>
+                        <div class="project-card__content">
+                            <p class="project-card__category">Graphic Design</p>
+                            <h3 class="project-card__title">Rihanna</h3>
+                            <p class="project-card__description">A music artist portrait graphic design.</p>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="graphic-design" hidden>
+                        <a class="project-card__image-link" href="./img/Designs/Tomi Perf Banner1.jpg"
+                            target="_blank" rel="noopener noreferrer">
+                            <img class="project-card__image" src="./img/Designs/Tomi Perf Banner1.jpg"
+                                alt="Tomi Perf fragrance banner graphic design">
+                        </a>
+                        <div class="project-card__content">
+                            <p class="project-card__category">Graphic Design</p>
+                            <h3 class="project-card__title">Tomi Perf Banner1</h3>
+                            <p class="project-card__description">A fragrance banner design for Tomi Perf.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="project-view-all-controls">
+                    <button class="project-view-all" type="button" data-category="website"
+                        aria-expanded="false" aria-controls="project-grid">View all websites</button>
+                    <button class="project-view-all" type="button" data-category="graphic-design"
+                        aria-expanded="false" aria-controls="project-grid">View all designs</button>
                 </div>
             </section>
 
