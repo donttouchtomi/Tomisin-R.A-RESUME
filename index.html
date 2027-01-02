@@ -4,463 +4,378 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="description" content="Tomisin R. Akinyemi — frontend developer and graphic designer portfolio.">
+    <title>Tomisin R. Akinyemi — Frontend Developer & Graphic Designer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
-        rel="stylesheet">
     <link
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
-
     <link rel="stylesheet" href="./css/styles.css">
     <script src="./js/script.js" defer></script>
-    <title>Tomisin R.A - RESUME</title>
 </head>
 
 <body id="top">
-    <div class="page">
-        <nav class="site-nav" aria-label="Main navigation">
-            <a class="site-nav__logo" href="#top" aria-label="Home">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                    <circle cx="12" cy="12" r="8"></circle>
-                    <path d="M4.5 12h15M12 4.5c2.2 2.1 3.3 4.6 3.3 7.5S14.2 17.4 12 19.5M12 4.5c-2.2 2.1-3.3 4.6-3.3 7.5S9.8 17.4 12 19.5"></path>
-                </svg>
-            </a>
+    <a class="skip-link" href="#main-content">Skip to content</a>
 
-            <div class="site-nav__links">
-                <a href="#about">About</a>
-                <a href="#experience">Experience</a>
-                <a href="#projects">Projects</a>
-                <a href="#certifications">Certifications</a>
-            </div>
+    <nav class="site-nav" aria-label="Main navigation">
+        <a class="brand" href="#top" aria-label="Tomisin Akinyemi home">
+            <span class="brand__mark">T</span>
+            <span class="brand__name">Tomisin Akinyemi</span>
+        </a>
 
-            <a class="site-nav__email" href="mailto:tomisinakin6@gmail.com">
-                tomisinakin6@gmail.com
-            </a>
+        <div class="site-nav__links">
+            <a href="#projects">Projects</a>
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
+        </div>
 
-            <button class="site-nav__menu-button" type="button" aria-label="Open menu"
-                aria-expanded="false" aria-controls="mobile-menu">
-                <span></span>
-                <span></span>
+        <div class="site-nav__actions">
+            <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"
+                aria-controls="mobile-menu">
+                <span></span><span></span>
             </button>
+        </div>
 
-            <div class="site-nav__mobile-panel" id="mobile-menu" hidden>
-                <a href="#about">About</a>
-                <a href="#experience">Experience</a>
-                <a href="#projects">Projects</a>
-                <a href="#certifications">Certifications</a>
-                <a class="site-nav__mobile-email" href="mailto:tomisinakin6@gmail.com">
-                    tomisinakin6@gmail.com
-                </a>
-            </div>
-        </nav>
+        <div class="mobile-menu" id="mobile-menu" hidden>
+            <a href="#projects">Projects</a>
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#certifications">Certificates</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
 
-        <header class="site-header">
-            <img class="profile-image" src="./img/Profile Picture.jpeg" alt="Portrait of Tomisin Akinyemi">
-
-            <div class="header-text">
-                <p class="header-label">Curriculum Vitae</p>
-                <h1>Tomisin .R. Akinyemi</h1>
-                <p class="role">Frontend Web Development | Graphic Designer | Tech and AI Enthusiast</p>
-                <p class="header-pill">Resume/Portfolio</p>
+    <main id="main-content">
+        <header class="hero">
+            <div class="hero__eyebrow reveal">Frontend developer · Graphic designer · Tech & AI enthusiast</div>
+            <div class="hero__grid">
+                <div class="hero__copy reveal">
+                    <h1>I build clear, useful digital experiences.</h1>
+                    <p class="hero__intro">I’m Tomisin R. Akinyemi, a frontend developer and graphic designer who enjoys
+                        turning ideas into responsive websites and visual work.</p>
+                    <div class="hero__buttons">
+                        <a class="button button--primary" href="#projects">View projects <span
+                                aria-hidden="true">↘</span></a>
+                        <a class="button button--secondary" href="#contact">Get in touch <span
+                                aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+                <div class="hero__portrait reveal">
+                    <div class="hero__portrait-frame">
+                        <img src="./img/Profile Picture.jpeg" alt="Portrait of Tomisin Akinyemi">
+                    </div>
+                    <p>Based in Lagos and Ekiti, Nigeria · Working remotely</p>
+                </div>
             </div>
         </header>
 
-        <main class="page-main">
-            <section id="about" class="content-section">
-                <h2 class="section-title">About</h2>
-                <p>I'm a detail-oriented creative and technology enthusiast with experience in
-                    document preparation, proofreading, and customer communication. I'm fluent in English, with a strong
-                    eye for detail, wording, and accuracy. I'm also a graphic designer and
-                    frontend developer, passionate about creating visually appealing designs and building functional,
-                    responsive websites. My interests extend into Artificial
-                    Intelligence, particularly AI tools, agents, and automation, where I'm constantly exploring new ways
-                    technology can solve problems and improve everyday experiences. I completed a frontend development
-                    internship in 2026 and enjoy learning, experimenting, and turning creative ideas into practical
-                    solutions.</p>
-            </section>
+        <section id="projects" class="section section--projects">
+            <div class="section-heading reveal">
+                <p class="section-kicker">Selected work</p>
+                <h2>Projects & creative work</h2>
+                <p>A mix of websites and graphic designs from my frontend development and graphic design learning
+                    journey.</p>
+            </div>
 
-            <section id="skills" class="content-section">
-                <h2 class="section-title">Skills &amp; Expertise</h2>
-                <ul class="simple-list">
-                    <li>Proofreading and error detection in documents.</li>
-                    <li>Fluent written and spoken English.</li>
-                    <li>Active listening and attention to detail.</li>
-                    <li>Document typing, formatting and preparation, with 99% typing accuracy at 30 WPM.</li>
-                    <li>Clear customer communication, price negotiation and issue resolution.</li>
-                    <li>Record keeping.</li>
-                    <li>Frontend web development, and graphic design fundamentals.</li>
-                </ul>
-            </section>
+            <div class="project-filters reveal" role="group" aria-label="Filter projects">
+                <button class="project-filter is-active" type="button" data-category="all"
+                    aria-pressed="true">All</button>
+                <button class="project-filter" type="button" data-category="website"
+                    aria-pressed="false">Websites</button>
+                <button class="project-filter" type="button" data-category="graphic-design" aria-pressed="false">Graphic
+                    designs</button>
+            </div>
 
-            <section id="experience" class="content-section">
-                <h2 class="section-title">Work Experience</h2>
+            <div class="project-grid" id="project-grid">
 
-                <div class="resume-row">
-                    <p class="resume-date">Sep 2021 — Dec 2023</p>
-                    <div class="resume-details">
+                <article class="project-card reveal" data-category="website">
+                    <div class="project-card__preview">
+                        <img src="./img/Projects/WHITESPACE.png" alt="Screenshot of Whitespace landing page"
+                            loading="lazy">
+                        <iframe src="https://whitespace-dem.netlify.app/"
+                            title="Live preview of Whitespace landing page" loading="lazy" hidden></iframe>
+                    </div>
+                    <div class="project-card__content">
+                        <p class="project-card__category">Website</p>
+                        <h3>Whitespace Landing Page</h3>
+                        <p>A landing page showcasing a clean, modern web layout.</p>
+                        <p class="project-card__tools"><span>Tools:</span> HTML, CSS, JavaScript</p>
+                        <a class="project-card__link" href="https://whitespace-dem.netlify.app/" target="_blank"
+                            rel="noopener noreferrer">Live website <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-category="website">
+                    <div class="project-card__preview">
+                        <img src="./img/Projects/THREADS.png" alt="Screenshot of THREADS fashion site" loading="lazy">
+                        <iframe src="https://threads-dem.netlify.app/" title="Live preview of THREADS fashion site"
+                            loading="lazy" hidden></iframe>
+                    </div>
+                    <div class="project-card__content">
+                        <p class="project-card__category">Website</p>
+                        <h3>THREADS Fashion Site</h3>
+                        <p>A fashion website created to showcase a modern clothing brand and collection.</p>
+                        <p class="project-card__tools"><span>Tools:</span> HTML, CSS, JavaScript</p>
+                        <a class="project-card__link" href="https://threads-dem.netlify.app/" target="_blank"
+                            rel="noopener noreferrer">Live website <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-category="website" hidden>
+                    <div class="project-card__preview">
+                        <img src="./img/Projects/SOLE.png" alt="Screenshot of SOLE footwear site" loading="lazy">
+                        <iframe src="https://soledemo.netlify.app/" title="Live preview of SOLE footwear site"
+                            loading="lazy" hidden></iframe>
+                    </div>
+                    <div class="project-card__content">
+                        <p class="project-card__category">Website</p>
+                        <h3>SOLE Footwear Site</h3>
+                        <p>A footwear website presenting a contemporary shoe brand and product range.</p>
+                        <p class="project-card__tools"><span>Tools:</span> HTML, CSS, JavaScript</p>
+                        <a class="project-card__link" href="https://soledemo.netlify.app/" target="_blank"
+                            rel="noopener noreferrer">Live website <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-category="graphic-design">
+                    <a class="project-card__preview project-card__preview--design"
+                        href="./img/Designs/ABC Consult I.jpg" target="_blank" rel="noopener noreferrer">
+                        <img src="./img/Designs/ABC Consult I.jpg"
+                            alt="ABC Consult I business consultation graphic design" loading="lazy">
+                    </a>
+                    <div class="project-card__content">
+                        <p class="project-card__category">Graphic design</p>
+                        <h3>ABC Consult I</h3>
+                        <p>A business consultation graphic design.</p>
+                        <p class="project-card__tools"><span>Tools:</span> Mostly CorelDRAW, Photoshop and Canva</p>
+                        <a class="project-card__link" href="./img/Designs/ABC Consult I.jpg" target="_blank"
+                            rel="noopener noreferrer">View design <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-category="graphic-design">
+                    <a class="project-card__preview project-card__preview--design" href="./img/Designs/Cench.jpg"
+                        target="_blank" rel="noopener noreferrer">
+                        <img src="./img/Designs/Cench.jpg" alt="Cench music artist portrait graphic design"
+                            loading="lazy">
+                    </a>
+                    <div class="project-card__content">
+                        <p class="project-card__category">Graphic design</p>
+                        <h3>Cench</h3>
+                        <p>A music artist portrait graphic design.</p>
+                        <p class="project-card__tools"><span>Tools:</span> Mostly CorelDRAW, Photoshop and Canva</p>
+                        <a class="project-card__link" href="./img/Designs/Cench.jpg" target="_blank"
+                            rel="noopener noreferrer">View design <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-category="graphic-design" hidden>
+                    <a class="project-card__preview project-card__preview--design"
+                        href="./img/Designs/Garnish Foods Logo I.jpg" target="_blank" rel="noopener noreferrer">
+                        <img src="./img/Designs/Garnish Foods Logo I.jpg"
+                            alt="Garnish Foods restaurant logo graphic design" loading="lazy">
+                    </a>
+                    <div class="project-card__content">
+                        <p class="project-card__category">Graphic design</p>
+                        <h3>Garnish Foods Logo I</h3>
+                        <p>A restaurant logo concept for Garnish Foods.</p>
+                        <p class="project-card__tools"><span>Tools:</span> Mostly CorelDRAW, Photoshop and Canva</p>
+                        <a class="project-card__link" href="./img/Designs/Garnish Foods Logo I.jpg" target="_blank"
+                            rel="noopener noreferrer">View design <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-category="graphic-design" hidden>
+                    <a class="project-card__preview project-card__preview--design" href="./img/Designs/Jorja Smith.jpg"
+                        target="_blank" rel="noopener noreferrer">
+                        <img src="./img/Designs/Jorja Smith.jpg" alt="Jorja Smith music artist portrait graphic design"
+                            loading="lazy">
+                    </a>
+                    <div class="project-card__content">
+                        <p class="project-card__category">Graphic design</p>
+                        <h3>Jorja Smith</h3>
+                        <p>A music artist portrait graphic design.</p>
+                        <p class="project-card__tools"><span>Tools:</span> Mostly CorelDRAW, Photoshop and Canva</p>
+                        <a class="project-card__link" href="./img/Designs/Jorja Smith.jpg" target="_blank"
+                            rel="noopener noreferrer">View design <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-category="graphic-design" hidden>
+                    <a class="project-card__preview project-card__preview--design"
+                        href="./img/Designs/Mr AK Tailor Flyer.jpg" target="_blank" rel="noopener noreferrer">
+                        <img src="./img/Designs/Mr AK Tailor Flyer.jpg"
+                            alt="Mr AK Tailor promotional flyer graphic design" loading="lazy">
+                    </a>
+                    <div class="project-card__content">
+                        <p class="project-card__category">Graphic design</p>
+                        <h3>Fashion DesignerFlyer</h3>
+                        <p>A promotional flyer for Mr AK Tailor.</p>
+                        <p class="project-card__tools"><span>Tools:</span> Mostly CorelDRAW, Photoshop and Canva</p>
+                        <a class="project-card__link" href="./img/Designs/Mr AK Tailor Flyer.jpg" target="_blank"
+                            rel="noopener noreferrer">View design <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+
+
+                <article class="project-card reveal" data-category="graphic-design" hidden>
+                    <a class="project-card__preview project-card__preview--design"
+                        href="./img/Designs/Tomi Perf Banner1.jpg" target="_blank" rel="noopener noreferrer">
+                        <img src="./img/Designs/Tomi Perf Banner1.jpg" alt="Tomi Perf fragrance banner graphic design"
+                            loading="lazy">
+                    </a>
+                    <div class="project-card__content">
+                        <p class="project-card__category">Graphic design</p>
+                        <h3>Perfume Flyer</h3>
+                        <p>A fragrance banner design for Tomi Perf.</p>
+                        <p class="project-card__tools"><span>Tools:</span> Mostly CorelDRAW, Photoshop and Canva</p>
+                        <a class="project-card__link" href="./img/Designs/Tomi Perf Banner1.jpg" target="_blank"
+                            rel="noopener noreferrer">View design <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="project-view-all-controls reveal">
+                <button class="project-view-all" type="button" data-category="website" aria-expanded="false"
+                    aria-controls="project-grid">View all websites</button>
+                <button class="project-view-all" type="button" data-category="graphic-design" aria-expanded="false"
+                    aria-controls="project-grid">View all designs</button>
+            </div>
+        </section>
+
+        <section id="about" class="section section--about">
+            <div class="section-heading reveal">
+                <p class="section-kicker">About</p>
+                <h2>Creative, curious, and always improving.</h2>
+            </div>
+            <div class="about-grid reveal">
+                <p>I’m a detail-oriented creative and technology enthusiast with experience in document preparation,
+                    proofreading, and customer communication. I’m fluent in English and have a strong eye for detail,
+                    wording, and accuracy.</p>
+                <p>I’m also a graphic designer and frontend developer. I enjoy creating visually appealing work and
+                    building functional, responsive websites. My interests include Artificial Intelligence, AI tools,
+                    agents, and automation.</p>
+                <p>I completed a frontend development internship in 2026 and enjoy experimenting, improving, and turning
+                    creative ideas into practical solutions.</p>
+            </div>
+            <div class="skills-list reveal">
+                <span>Proofreading</span>
+                <span>English communication</span>
+                <span>Document formatting</span>
+                <span>Customer communication</span>
+                <span>Frontend development</span>
+                <span>Graphic design</span>
+                <span>AI tools & automation</span>
+            </div>
+        </section>
+
+        <section id="experience" class="section section--experience">
+            <div class="section-heading reveal">
+                <p class="section-kicker">Experience</p>
+                <h2>Where I’ve worked</h2>
+            </div>
+            <div class="timeline">
+                <article class="timeline__item reveal">
+                    <p class="timeline__date">Sep 2021 — Dec 2023</p>
+                    <div>
                         <h3>Computer Operator and Salesperson</h3>
-                        <p class="resume-company">Crayon Media Concepts</p>
-                        <p class="resume-location">Lagos, Nigeria</p>
-                        <p class="resume-description">Typed, formatted, designed and proofread documents and printed
-                            materials for customers. Served customers daily on paper, stationery and printing orders,
-                            negotiated prices and resolved pricing disputes.</p>
+                        <p class="timeline__company">Crayon Media Concepts · Lagos, Nigeria</p>
+                        <p>Typed, formatted, designed and proofread documents and printed materials for customers.
+                            Served customers daily on paper, stationery and printing orders, negotiated prices and
+                            resolved pricing disputes.</p>
                     </div>
-                </div>
-
-                <div class="resume-row">
-                    <p class="resume-date">Mar 2023 — Dec 2024</p>
-                    <div class="resume-details">
+                </article>
+                <article class="timeline__item reveal">
+                    <p class="timeline__date">Mar 2023 — Dec 2024</p>
+                    <div>
                         <h3>Salesperson</h3>
-                        <p class="resume-company">Dadsys Gadget's</p>
-                        <p class="resume-location">Lagos, Nigeria</p>
-                        <p class="resume-description">Sold laptops, speakers, chargers and power banks. Handled price
-                            negotiation, quotes, order entry, returns, complaints and reorders.</p>
+                        <p class="timeline__company">Dadsys Gadget’s · Lagos, Nigeria</p>
+                        <p>Sold laptops, speakers, chargers and power banks. Handled price negotiation, quotes, order
+                            entry, returns, complaints and reorders.</p>
                     </div>
-                </div>
-
-                <div class="resume-row">
-                    <p class="resume-date">Feb 2026 — Apr 2026</p>
-                    <div class="resume-details">
+                </article>
+                <article class="timeline__item reveal">
+                    <p class="timeline__date">Feb 2026 — Apr 2026</p>
+                    <div>
                         <h3>Frontend Developer Intern</h3>
-                        <p class="resume-company">Trueminds Innovation</p>
-                        <p class="resume-description">Built the Chuk's Kitchen website using JavaScript, with AI
-                            assistance on parts of the code, then worked with a team on a second full project.</p>
+                        <p class="timeline__company">Trueminds Innovation</p>
+                        <p>Built the Chuk’s Kitchen website using JavaScript, with AI assistance on parts of the code,
+                            then worked with a team on a second full project.</p>
                     </div>
-                </div>
-            </section>
+                </article>
+            </div>
+        </section>
 
-            <section id="education" class="content-section">
-                <h2 class="section-title">Education</h2>
-
-                <div class="resume-row">
-                    <p class="resume-date">In progress</p>
-                    <div class="resume-details">
-                        <h3>Ekiti State University</h3>
-                        <p class="resume-company">Bachelor's Degree in Civil Engineering</p>
-                        <p class="resume-location">Lagos, Nigeria</p>
+        <section id="certifications" class="section section--certificates">
+            <div class="section-heading reveal">
+                <p class="section-kicker">Certificates</p>
+                <h2>Learning, documented.</h2>
+            </div>
+            <div class="certificate-grid">
+                <article class="certificate-card reveal">
+                    <iframe
+                        src="./certificate/Fundamentals of Graphic Design Certificate .pdf#toolbar=0&navpanes=0&scrollbar=0&page=1&view=FitH"
+                        title="Fundamentals of Graphic Design certificate preview" loading="lazy"></iframe>
+                    <div>
+                        <p>Coursera</p>
+                        <h3>Fundamentals of Graphic Design</h3>
+                        <a href="./certificate/Fundamentals of Graphic Design Certificate .pdf" target="_blank"
+                            rel="noopener noreferrer">Open PDF <span aria-hidden="true">↗</span></a>
                     </div>
+                </article>
+                <article class="certificate-card reveal">
+                    <iframe
+                        src="./certificate/Truemind Certificate.pdf#toolbar=0&navpanes=0&scrollbar=0&page=1&view=FitH"
+                        title="Frontend Developer Internship certificate preview" loading="lazy"></iframe>
+                    <div>
+                        <p>Trueminds Innovation · 2026</p>
+                        <h3>Frontend Developer Internship Certificate</h3>
+                        <a href="./certificate/Truemind Certificate.pdf" target="_blank" rel="noopener noreferrer">Open
+                            PDF <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+                <article class="certificate-card reveal">
+                    <iframe
+                        src="./certificate/Mercor Introduction to AI Agents Cert.pdf#toolbar=0&navpanes=0&scrollbar=0&page=1&view=FitH"
+                        title="Mercor Introduction to AI Agents certificate preview" loading="lazy"></iframe>
+                    <div>
+                        <p>Mercor Academy · 2026</p>
+                        <h3>Mercor Introduction to AI Agents Certificate</h3>
+                        <a href="./certificate/Mercor Introduction to AI Agents Cert.pdf" target="_blank"
+                            rel="noopener noreferrer">Open PDF <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="section section--contact">
+            <div class="contact-panel reveal">
+                <p class="section-kicker">Get in touch</p>
+                <h2>Have a project or idea?</h2>
+                <p>Send me an email or message on WhatsApp. I’m based in Lagos, Nigeria and available for remote work.
+                </p>
+                <div class="contact-buttons">
+                    <a class="button button--light" href="mailto:tomisinakin6@gmail.com">Email me <span
+                            aria-hidden="true">↗</span></a>
+                    <a class="button button--outline-light" href="https://wa.me/2349021554020" target="_blank"
+                        rel="noopener noreferrer">WhatsApp <span aria-hidden="true">↗</span></a>
                 </div>
-            </section>
-
-            <section id="certifications" class="content-section">
-                <h2 class="section-title">Certifications</h2>
-
-                <div class="certificate-grid">
-                    <article class="certificate-card">
-                        <iframe class="certificate-card__preview"
-                            src="./certificate/Fundamentals of Graphic Design Certificate .pdf#toolbar=0&amp;navpanes=0&amp;scrollbar=0&amp;page=1&amp;view=FitH"
-                            title="Preview of the Fundamentals of Graphic Design certificate" loading="lazy"></iframe>
-                        <div class="certificate-card__content">
-                            <p class="certificate-card__label">Certification</p>
-                            <h3 class="certificate-card__title">Fundamentals of Graphic Design</h3>
-                            <p class="certificate-card__issuer">Coursera</p>
-                            <a class="certificate-card__link"
-                                href="./certificate/Fundamentals of Graphic Design Certificate .pdf" target="_blank"
-                                rel="noopener noreferrer">Open PDF</a>
-                        </div>
-                    </article>
-
-                    <article class="certificate-card">
-                        <iframe class="certificate-card__preview"
-                            src="./certificate/Truemind Certificate.pdf#toolbar=0&amp;navpanes=0&amp;scrollbar=0&amp;page=1&amp;view=FitH"
-                            title="Preview of the Frontend Developer Internship certificate" loading="lazy"></iframe>
-                        <div class="certificate-card__content">
-                            <p class="certificate-card__label">Certification</p>
-                            <h3 class="certificate-card__title">Frontend Developer Internship Certificate</h3>
-                            <p class="certificate-card__issuer">Trueminds Innovation, 2026</p>
-                            <a class="certificate-card__link" href="./certificate/Truemind Certificate.pdf"
-                                target="_blank" rel="noopener noreferrer">Open PDF</a>
-                        </div>
-                    </article>
-
-                    <article class="certificate-card">
-                        <iframe class="certificate-card__preview"
-                            src="./certificate/Mercor Introduction to AI Agents Cert.pdf#toolbar=0&amp;navpanes=0&amp;scrollbar=0&amp;page=1&amp;view=FitH"
-                            title="Preview of the AI AgentsOk certificate" loading="lazy"></iframe>
-                        <div class="certificate-card__content">
-                            <p class="certificate-card__label">Certification</p>
-                            <h3 class="certificate-card__title">Mercor Introduction to AI Agents Certificate</h3>
-                            <p class="certificate-card__issuer">Mercor Academy, 2026</p>
-                            <a class="certificate-card__link"
-                                href="./certificate/Mercor Introduction to AI Agents Cert.pdf" target="_blank"
-                                rel="noopener noreferrer">Open PDF</a>
-                        </div>
-                    </article>
+                <div class="contact-details">
+                    <a href="mailto:tomisinakin6@gmail.com">tomisinakin6@gmail.com</a>
+                    <a href="https://wa.me/2349021554020" target="_blank" rel="noopener noreferrer">+234 902 155
+                        4020</a>
                 </div>
-            </section>
+            </div>
+        </section>
+    </main>
 
-            <section id="projects" class="content-section">
-                <h2 class="section-title">Projects &amp; Creative Works</h2>
-                <p class="section-introduction">A selection of website and creative work completed during my
-                    frontend development and graphic design learning journey.</p>
-
-                <div class="project-filters" role="group" aria-label="Filter projects">
-                    <button class="project-filter is-active" type="button" data-category="all"
-                        aria-pressed="true">All</button>
-                    <button class="project-filter" type="button" data-category="website"
-                        aria-pressed="false">Websites</button>
-                    <button class="project-filter" type="button" data-category="graphic-design"
-                        aria-pressed="false">Designs</button>
-                </div>
-
-                <div class="project-grid" id="project-grid">
-                    <article class="project-card" data-category="website">
-                        <div class="project-card__preview-wrap">
-                            <iframe class="project-card__preview" src="https://chuks-kitchen-demo.netlify.app/"
-                                title="Live preview of Chuk's Kitchen" loading="lazy"></iframe>
-                            <a class="project-card__preview-link"
-                                href="https://chuks-kitchen-demo.netlify.app/" target="_blank"
-                                rel="noopener noreferrer" aria-label="Visit Chuk's Kitchen website"></a>
-                        </div>
-                        <div class="project-card__content">
-                            <p class="project-card__category">Website</p>
-                            <h3 class="project-card__title">Chuk's Kitchen Website</h3>
-                            <p class="project-card__description">A website built during my frontend development
-                                internship using JavaScript.</p>
-                            <div class="project-card__links">
-                                <a class="project-card__link" href="https://chuks-kitchen-demo.netlify.app/" target="_blank" rel="noopener noreferrer">
-                                    Visit Website
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="project-card" data-category="website">
-                        <div class="project-card__preview-wrap">
-                            <iframe class="project-card__preview" src="https://whitespace-dem.netlify.app/"
-                                title="Live preview of the Whitespace landing page" loading="lazy"></iframe>
-                            <a class="project-card__preview-link"
-                                href="https://whitespace-dem.netlify.app/" target="_blank"
-                                rel="noopener noreferrer" aria-label="Visit the Whitespace landing page"></a>
-                        </div>
-                        <div class="project-card__content">
-                            <p class="project-card__category">Website</p>
-                            <h3 class="project-card__title">Whitespace Landing Page</h3>
-                            <p class="project-card__description">A landing page showcasing a clean, modern web layout.</p>
-                            <div class="project-card__links">
-                                <a class="project-card__link" href="https://whitespace-dem.netlify.app/"
-                                    target="_blank" rel="noopener noreferrer">
-                                    Visit Website
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="project-card" data-category="website">
-                        <div class="project-card__preview-wrap">
-                            <iframe class="project-card__preview" src="https://threads-dem.netlify.app/"
-                                title="Live preview of the THREADS fashion site" loading="lazy"></iframe>
-                            <a class="project-card__preview-link"
-                                href="https://threads-dem.netlify.app/" target="_blank"
-                                rel="noopener noreferrer" aria-label="Visit the THREADS fashion site"></a>
-                        </div>
-                        <div class="project-card__content">
-                            <p class="project-card__category">Website</p>
-                            <h3 class="project-card__title">THREADS Fashion Site</h3>
-                            <p class="project-card__description">A fashion website created to showcase a modern
-                                clothing brand and its collection.</p>
-                            <div class="project-card__links">
-                                <a class="project-card__link" href="https://threads-dem.netlify.app/"
-                                    target="_blank" rel="noopener noreferrer">
-                                    Visit Website
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="project-card" data-category="website">
-                        <div class="project-card__preview-wrap">
-                            <iframe class="project-card__preview" src="https://soledemo.netlify.app/"
-                                title="Live preview of the SOLE footwear site" loading="lazy"></iframe>
-                            <a class="project-card__preview-link"
-                                href="https://soledemo.netlify.app/" target="_blank"
-                                rel="noopener noreferrer" aria-label="Visit the SOLE footwear site"></a>
-                        </div>
-                        <div class="project-card__content">
-                            <p class="project-card__category">Website</p>
-                            <h3 class="project-card__title">SOLE Footwear Site</h3>
-                            <p class="project-card__description">A footwear website presenting a contemporary shoe
-                                brand and product range.</p>
-                            <div class="project-card__links">
-                                <a class="project-card__link" href="https://soledemo.netlify.app/"
-                                    target="_blank" rel="noopener noreferrer">
-                                    Visit Website
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-
-                    <article class="project-card" data-category="graphic-design">
-                        <a class="project-card__image-link" href="./img/Designs/ABC Consult I.jpg"
-                            target="_blank" rel="noopener noreferrer">
-                            <img class="project-card__image" src="./img/Designs/ABC Consult I.jpg"
-                                alt="ABC Consult I business consultation graphic design">
-                        </a>
-                        <div class="project-card__content">
-                            <p class="project-card__category">Graphic Design</p>
-                            <h3 class="project-card__title">ABC Consult I</h3>
-                            <p class="project-card__description">A business consultation graphic design.</p>
-                        </div>
-                    </article>
-
-                    <article class="project-card" data-category="graphic-design">
-                        <a class="project-card__image-link" href="./img/Designs/Brutalism.jpg"
-                            target="_blank" rel="noopener noreferrer">
-                            <img class="project-card__image" src="./img/Designs/Brutalism.jpg"
-                                alt="Brutalist poster graphic design with bold geometric typography">
-                        </a>
-                        <div class="project-card__content">
-                            <p class="project-card__category">Graphic Design</p>
-                            <h3 class="project-card__title">Brutalism</h3>
-                            <p class="project-card__description">A bold poster inspired by brutalist visual design.</p>
-                        </div>
-                    </article>
-
-                    <article class="project-card" data-category="graphic-design">
-                        <a class="project-card__image-link" href="./img/Designs/Cench.jpg"
-                            target="_blank" rel="noopener noreferrer">
-                            <img class="project-card__image" src="./img/Designs/Cench.jpg"
-                                alt="Cench music artist portrait graphic design">
-                        </a>
-                        <div class="project-card__content">
-                            <p class="project-card__category">Graphic Design</p>
-                            <h3 class="project-card__title">Cench</h3>
-                            <p class="project-card__description">A music artist portrait graphic design.</p>
-                        </div>
-                    </article>
-
-
-                    <article class="project-card" data-category="graphic-design" hidden>
-                        <a class="project-card__image-link" href="./img/Designs/Garnish Foods Logo I.jpg"
-                            target="_blank" rel="noopener noreferrer">
-                            <img class="project-card__image" src="./img/Designs/Garnish Foods Logo I.jpg"
-                                alt="Garnish Foods restaurant logo graphic design">
-                        </a>
-                        <div class="project-card__content">
-                            <p class="project-card__category">Graphic Design</p>
-                            <h3 class="project-card__title">Garnish Foods Logo I</h3>
-                            <p class="project-card__description">A restaurant logo concept for Garnish Foods.</p>
-                        </div>
-                    </article>
-
-                    <article class="project-card" data-category="graphic-design" hidden>
-                        <a class="project-card__image-link" href="./img/Designs/Jorja Smith.jpg"
-                            target="_blank" rel="noopener noreferrer">
-                            <img class="project-card__image" src="./img/Designs/Jorja Smith.jpg"
-                                alt="Jorja Smith music artist portrait graphic design">
-                        </a>
-                        <div class="project-card__content">
-                            <p class="project-card__category">Graphic Design</p>
-                            <h3 class="project-card__title">Jorja Smith</h3>
-                            <p class="project-card__description">A music artist portrait graphic design.</p>
-                        </div>
-                    </article>
-
-                    <article class="project-card" data-category="graphic-design" hidden>
-                        <a class="project-card__image-link" href="./img/Designs/Lil Nas X.jpg"
-                            target="_blank" rel="noopener noreferrer">
-                            <img class="project-card__image" src="./img/Designs/Lil Nas X.jpg"
-                                alt="Lil Nas X music artist portrait graphic design">
-                        </a>
-                        <div class="project-card__content">
-                            <p class="project-card__category">Graphic Design</p>
-                            <h3 class="project-card__title">Lil Nas X</h3>
-                            <p class="project-card__description">A music artist portrait graphic design.</p>
-                        </div>
-                    </article>
-
-                    <article class="project-card" data-category="graphic-design" hidden>
-                        <a class="project-card__image-link" href="./img/Designs/Mr AK Tailor Flyer.jpg"
-                            target="_blank" rel="noopener noreferrer">
-                            <img class="project-card__image" src="./img/Designs/Mr AK Tailor Flyer.jpg"
-                                alt="Mr AK Tailor promotional flyer graphic design">
-                        </a>
-                        <div class="project-card__content">
-                            <p class="project-card__category">Graphic Design</p>
-                            <h3 class="project-card__title">Mr AK Tailor Flyer</h3>
-                            <p class="project-card__description">A promotional flyer for Mr AK Tailor.</p>
-                        </div>
-                    </article>
-
-                    <article class="project-card" data-category="graphic-design" hidden>
-                        <a class="project-card__image-link" href="./img/Designs/Rihanna.jpg"
-                            target="_blank" rel="noopener noreferrer">
-                            <img class="project-card__image" src="./img/Designs/Rihanna.jpg"
-                                alt="Rihanna music artist portrait graphic design">
-                        </a>
-                        <div class="project-card__content">
-                            <p class="project-card__category">Graphic Design</p>
-                            <h3 class="project-card__title">Rihanna</h3>
-                            <p class="project-card__description">A music artist portrait graphic design.</p>
-                        </div>
-                    </article>
-
-                    <article class="project-card" data-category="graphic-design" hidden>
-                        <a class="project-card__image-link" href="./img/Designs/Tomi Perf Banner1.jpg"
-                            target="_blank" rel="noopener noreferrer">
-                            <img class="project-card__image" src="./img/Designs/Tomi Perf Banner1.jpg"
-                                alt="Tomi Perf fragrance banner graphic design">
-                        </a>
-                        <div class="project-card__content">
-                            <p class="project-card__category">Graphic Design</p>
-                            <h3 class="project-card__title">Tomi Perf Banner1</h3>
-                            <p class="project-card__description">A fragrance banner design for Tomi Perf.</p>
-                        </div>
-                    </article>
-                </div>
-
-                <div class="project-view-all-controls">
-                    <button class="project-view-all" type="button" data-category="website"
-                        aria-expanded="false" aria-controls="project-grid">View all websites</button>
-                    <button class="project-view-all" type="button" data-category="graphic-design"
-                        aria-expanded="false" aria-controls="project-grid">View all designs</button>
-                </div>
-            </section>
-
-            <section id="contact" class="content-section">
-                <h2 class="section-title">Contact</h2>
-
-                <div class="contact-row">
-                    <p class="contact-label">Phone</p>
-                    <p class="contact-value">0902 155 4020</p>
-                </div>
-
-                <div class="contact-row">
-                    <p class="contact-label">Email</p>
-                    <p class="contact-value">tomisinakin6@gmail.com</p>
-                </div>
-
-                <div class="contact-row">
-                    <p class="contact-label">Address</p>
-                    <p class="contact-value">Lagos, Nigeria</p>
-                </div>
-
-                <div class="contact-row">
-                    <p class="contact-label">LinkedIn</p>
-                    <p class="contact-value">
-                        <a href="https://www.linkedin.com/in/akinyemi-oluwatomisin-14b4a0313/"
-                            target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                    </p>
-                </div>
-
-
-                <div class="contact-row">
-                    <p class="contact-label">Twitter</p>
-                    <p class="contact-value">
-                        <a href="https://x.com/donttouch_tomi/"
-                            target="_blank" rel="noopener noreferrer">Twitter</a>
-                    </p>
-                </div>
-            </section>
-        </main>
-
-        <footer class="site-footer">
-            <p>© 2026 by Tomisin Akinyemi.</p>
-        </footer>
-    </div>
+    <footer class="site-footer">
+        <p>© 2027 Tomisin R.A. Akinyemi.</p>
+        <a href="#top">Back to top ↑</a>
+    </footer>
 </body>
 
 </html>
